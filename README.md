@@ -37,4 +37,22 @@ todo-in-agent/
   agents/openai.yaml
 ```
 
-Choose and add a license before publishing this repository publicly.
+## Open Source Compliance
+
+License: MIT. See [LICENSE](LICENSE).
+
+Third-party dependencies: none.
+
+Bundled assets: none.
+
+Runtime network access: none. This repository contains a text-only Codex skill and metadata.
+
+## Security
+
+Do not include secrets, credentials, private customer data, or proprietary source excerpts in public prompt-backed todos.
+
+For reporting guidance, see [SECURITY.md](SECURITY.md).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
