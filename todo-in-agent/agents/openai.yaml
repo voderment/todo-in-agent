@@ -1,0 +1,4 @@
+interface:
+  display_name: "Todo in Agent"
+  short_description: "Create prompt-backed deferred todos."
+  default_prompt: "Convert this discussion into a deferred todo with context, decision, risks, constraints, acceptance criteria, and a self-contained follow-up prompt."
